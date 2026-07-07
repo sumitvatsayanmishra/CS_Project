@@ -1,0 +1,32 @@
+{
+  "name": "NotificationSetting",
+  "type": "object",
+  "properties": {
+    "email_enabled": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the student wants email reminders"
+    },
+    "reminder_days_before": {
+      "type": "number",
+      "default": 1,
+      "description": "How many days before the due date to send a reminder"
+    },
+    "quiet_hours_enabled": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether to suppress reminders during quiet hours"
+    },
+    "quiet_start": {
+      "type": "string",
+      "default": "22:00",
+      "description": "Start of quiet hours (HH:mm)"
+    },
+    "quiet_end": {
+      "type": "string",
+      "default": "08:00",
+      "description": "End of quiet hours (HH:mm)"
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Submission",
+  "type": "object",
+  "properties": {
+    "assignment_id": {
+      "type": "string",
+      "description": "Reference to the assignment"
+    },
+    "answer_text": {
+      "type": "string",
+      "description": "Student's written answer"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Uploaded answer files"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "submitted",
+        "graded",
+        "returned"
+      ],
+      "default": "submitted"
+    },
+    "marks_obtained": {
+      "type": "number",
+      "description": "Marks given by admin"
+    },
+    "feedback": {
+      "type": "string",
+      "description": "Admin feedback on the submission"
+    },
+    "student_name": {
+      "type": "string",
+      "description": "Name of the student who submitted"
+    },
+    "student_email": {
+      "type": "string",
+      "description": "Email of the student"
+    }
+  },
+  "required": [
+    "assignment_id",
+    "answer_text"
+  ]
+}

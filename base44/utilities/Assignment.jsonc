@@ -1,0 +1,70 @@
+{
+  "name": "Assignment",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the assignment"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description and instructions"
+    },
+    "subject": {
+      "type": "string",
+      "enum": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Computer Science",
+        "English",
+        "History",
+        "Geography",
+        "Economics",
+        "Other"
+      ],
+      "description": "Subject area"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Deadline for submission"
+    },
+    "total_marks": {
+      "type": "number",
+      "description": "Maximum marks for this assignment"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "published",
+        "closed"
+      ],
+      "default": "draft"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "default": "medium"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "File URLs for reference materials"
+    }
+  },
+  "required": [
+    "title",
+    "subject",
+    "due_date",
+    "total_marks"
+  ]
+}
