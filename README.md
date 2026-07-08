@@ -1,4 +1,4 @@
-# AI Assignment Platform Project
+# 2. AI Assignment Platform Project
 
 Use this repository to run and edit the app locally, then publish changes back through Base44.
 
